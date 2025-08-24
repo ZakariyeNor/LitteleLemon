@@ -9,6 +9,7 @@ django = "*"
 django-filter = "*"
 djoser = "*"
 djangorestframework-simplejwt = "*"
+bleach = "*"
 
 [dev-packages]
 
